@@ -12,9 +12,9 @@ Windows can be unreliable, as are many utilities that are supposed to solve a si
 
 No admin · No account · No telemetry · Never fakes input
 
-<a href="https://spric76.github.io/KIT/#demo"><img src="https://spric76.github.io/KIT/img/scenes/cosmos-1.jpg" width="720" alt="Cosmos, one of Night's faces, a frame from six seconds of KiT left to run on its own"></a>
+<a href="https://spric76.github.io/KIT/#demo"><img src="https://spric76.github.io/KIT/img/scenes/cosmos-1.jpg" width="720" alt="Cosmic Marbles, one of Night's faces, a frame from six seconds of KiT left to run on its own"></a>
 
-Six seconds of Cosmos, recorded from KiT as it ran. [Watch it play, and try the three modes yourself.](https://spric76.github.io/KIT/#demo)
+Six seconds of Cosmic Marbles, recorded from KiT as it ran. [Watch it play, and try the three modes yourself.](https://spric76.github.io/KIT/#demo)
 
 <img src="https://spric76.github.io/KIT/img/bar-light.png" width="366" alt="The KiT bar in Light, with Night and Off beside it">
 
@@ -24,7 +24,7 @@ KiT is a quiet Windows companion that keeps your session awake (Light) or darken
 
 ## Dark doesn't have to be dead.
 
-Night screensavers/faces: Blackout, **Cosmos** (cosmic anomalous marbles), Slither, Orbit, DVD — or **Monitor off**, which turns your displays off to save power while everything else keeps running. Burn-safe motion. Built to feel alive, not busy.
+Night screensavers/faces: Blackout, **Cosmic Marbles** (cosmic anomalous marbles), Cosmos, Slither, Orbit, DVD — or **Monitor off**, which turns your displays off to save power while everything else keeps running. Burn-safe motion. Built to feel alive, not busy.
 
 Pick a face for Night, or let Random choose one each time. No two Nights play out alike.
 
