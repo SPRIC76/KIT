@@ -12,7 +12,8 @@ Quiet. Efficient. Under your control. No account. No cloud dashboard. No “enga
 - In **Night**, darkens the display over your windows without moving or closing them; a touch of activity returns you, and **Escape** or **Space** always does, even with **Hold Night** on
 - Offers global hotkeys for Light, Night, Off, and flip — chords only, never a record of what you type
 - Draws its Night faces and control bar locally
-- Checks for updates only when you choose **Check for updates…**
+- Checks for updates when it starts and when you choose **Check for updates…**, and asks before installing anything. **Settings → Allow update checks** in the tray turns that off
+- Sends one anonymous count a day: the KiT version, Windows 10 or 11, and which modes, faces and options were used. No ID, no name, no files. **Settings → Send anonymous usage count** in the tray turns it off
 - Runs as a single instance
 
 ## What it never does
@@ -20,7 +21,7 @@ Quiet. Efficient. Under your control. No account. No cloud dashboard. No “enga
 - Record keystrokes or clipboard
 - Fake mouse or keyboard input
 - Store, send, or type credentials
-- Call home, collect telemetry, or open the network except that opt-in update path
+- Send anything that identifies you or your PC, or open the network beyond those two paths
 - Demand administrator rights for ordinary use
 
 ## Official source

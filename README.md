@@ -1,20 +1,18 @@
-<img width="1200" height="630" alt="KiT — Keep it Ticking. Instant screen blackout. Your PC stays awake." src="https://spric76.github.io/KIT/og-image.png" />
+<a href="https://spric76.github.io/KIT/#demo"><img width="620" height="395" alt="KiT — Keep it Ticking. Instant screen blackout. Your PC stays awake. The live demo: an export and an AI agent keep working in Light, the screen goes dark for Night while the export keeps counting, and Off lets the PC sleep." src="https://spric76.github.io/KIT/img/demo-hero.gif" /></a>
+
+**[Try it live](https://spric76.github.io/KIT/#demo)**: click Light, Night and Off and watch your work keep going.
 
 # KiT: Instant screen blackout. Your PC stays awake.
 
 Your render finishes. Your download lands. Your AI agent keeps working. When you want it, Ctrl+Shift+K darkens the display without the PC going to sleep.
 
-Ctrl+Shift+K instantly darkens the screen. Living screensavers, auto after idle and monitor brightness, if you want them.
+Ctrl+Shift+K instantly darkens the screen. Optional living screensavers, auto after idle and monitor brightness, plus other accessibility and customization.
 
 Windows can be unreliable, as are many utilities that are supposed to solve a simple problem. KiT runs from a single file — privately, securely, efficiently and reliably — to keep your PC awake.
 
 **[Download KiT](https://github.com/SPRIC76/KIT/releases/latest/download/KIT-Setup.exe)** · [See Night play](https://spric76.github.io/KIT/#night) · [Trust](TRUST.md)
 
-No admin · No account · No telemetry · Never fakes input
-
-<a href="https://spric76.github.io/KIT/#demo"><img src="https://spric76.github.io/KIT/img/scenes/cosmos-1.jpg" width="720" alt="Cosmic Marbles, one of Night's faces, a frame from six seconds of KiT left to run on its own"></a>
-
-Six seconds of Cosmic Marbles, recorded from KiT as it ran. [Watch it play, and try the three modes yourself.](https://spric76.github.io/KIT/#demo)
+No admin · No account · No personal data · Never presses keys for you
 
 <img src="https://spric76.github.io/KIT/img/bar-light.png" width="366" alt="The KiT bar in Light, with Night and Off beside it">
 
@@ -64,25 +62,27 @@ One gesture each. No schedules. No idle.  No hassle.
 
 A low-profile bar sits just above the taskbar — there when you want it, gone when you don’t. Double-click the tray icon to show or hide it. Right-click the tray for settings, Ghost, Hold Night, Auto after idle, and the Night faces.
 
-<img src="https://spric76.github.io/KIT/img/tray-menu.png" width="320" alt="KiT's real right-click tray menu: Light, Night, Off, Hide control bar, Ghost bar, Hold Night, Run at Windows sign-in, Auto after idle, Night brightness, Monitor brightness, Screensaver (Night), Check for updates and Quit">
+<img src="https://spric76.github.io/KIT/img/tray-menu.png" width="560" alt="KiT's real right-click tray menu with Keys open: Ctrl+Shift+K for Night, Ctrl+Shift+D for Light, tap either twice to flip, hold either 2 seconds for Off, Space or Esc to leave Night, and Change keys; beside it Settings (Allow update checks, Send anonymous usage count), Light, Night, Off, Hide control bar, Ghost bar, Hold Night, Auto after idle, Night brightness, Monitor brightness, What Night shows, Run at startup, Check for updates and Quit">
 
 ### Toggles/Keybinds
 
 | Keys | Mode |
 |---|---|
+| **Ctrl+Shift + K** | Night |
+| **Double-tap Ctrl+Shift + D** | Night too, on any keyboard |
 | **Ctrl+Shift + D** | Light · Default mode |
-| **Ctrl+Shift + K** | Night · Auto-wakes on mouse/keyboard activity |
+| **Move the mouse, Space or Esc** | Leave Night (Space or Esc when Night is held) |
 
-Hold either 2 seconds for Off · double-tap to flip to the opposite mode (Light → Night, Night → Light). Prefer other keys? Pick your own Light and Night keys from the tray's Keys item.
+Double-tap either key to flip between Light and Night. Hold either 2 seconds for Off. Hover **Keys** in the tray to see them all, or pick your own.
 
 ### Set it once, then forget it
 
-- Optional **Ghost** — transparent, click-through Control Bar/UI Element.
-- Optional **Hold Night** — stay dark until you say otherwise. **Esc** or **Space** leaves Hold Night.
+- Optional **Ghost** — a see-through control bar; clicks pass through it.
+- Optional **Hold Night** — keep Night until key press. **Esc** or **Space** leaves Hold Night.
 - Optional **Auto after idle** — from Off or Light, enter Light or Night after 1, 5, 10, 15 or 30 quiet minutes.
 - Optional **Night brightness** — how deep Night goes, from a soft dim to fully dark.
-- Optional **Monitor brightness** — a convenience for displays with DDC/analog brightness controls; sets the panel's own brightness from the tray instead of reaching for its buttons, and does nothing on displays without DDC (most laptop panels).
-- Optional run at sign-in.
+- Optional **Monitor brightness** — your screen's own brightness from the tray: a laptop's Windows slider, or a monitor's own brightness instead of its buttons.
+- Run at startup, on unless you turn it off.
 
 Remembers how you left it.
 
@@ -90,15 +90,16 @@ Remembers how you left it.
 
 ## Small, local, and honest about it.
 
-One program. Entirely local. No accounts. No telemetry. No theater (except the screensavers).
+One program. No accounts. No personal data. No theater (except the screensavers).
 
-Single instance, no telemetry, no account, no cloud, no keystroke recording, no clipboard access, no fake input. SHA-256-verified releases on GitHub. Two launches: installer (current-user scope) and portable (no admin needed). Also on winget: `winget install --id SPRIC76.KIT -e`.
+Single instance, no personal data, no account, no cloud, no keystroke recording, no clipboard access, never presses keys or moves the mouse for you. SHA-256-verified releases on GitHub. Two launches: installer (current-user scope) and portable (no admin needed). Also on winget: `winget install --id SPRIC76.KIT -e`.
 
 | It does | It never |
 |---|---|
 | Asks Windows to keep the session and screen awake | Records keystrokes or reads the clipboard |
 | Offers global chords for Light, Night, Off and flip, never a record of what you type | Moves the mouse or presses keys |
-| Checks for updates only when you click **Check for updates…** | Calls home, or touches the network on its own |
+| Checks for updates when it starts and when you click **Check for updates…**; **Settings → Allow update checks** turns that off | Sends your name, an ID, file names or anything you type |
+| Sends one anonymous daily count of the modes and faces used; one tray switch turns it off | Sends anything that identifies you or your PC |
 
 The full account, in the maker's words: [TRUST.md](TRUST.md).
 
@@ -144,7 +145,7 @@ Yes. No account, no tier, nothing to unlock. It's closed-source freeware; the [l
 <details>
 <summary><strong>How is Night different from turning the monitor off?</strong></summary>
 
-Night keeps the machine working while every display goes dark, with no buttons to find. A touch of the mouse or keyboard brings you straight back, or Hold Night keeps it dark until you press Esc or Space. To save power, pick Monitor off in the tray's Screensaver (Night) menu: Night then turns the displays off, and a touch still brings them back.
+Night keeps the machine working while every display goes dark, with no buttons to find. A touch of the mouse or keyboard brings you straight back, or Hold Night keeps it dark until you press Esc or Space. To save power, pick Monitor off in the tray's What Night shows menu: Night then turns the displays off, and a touch still brings them back.
 </details>
 
 <details>
@@ -162,7 +163,7 @@ Windows looks twice at new publishers; that's ordinary, not a verdict. Compare t
 <details>
 <summary><strong>How do I remove it completely?</strong></summary>
 
-Uninstall from Settings → Apps, or turn off Run at sign-in and delete the portable file. Settings live in `%LOCALAPPDATA%\KiT` (`%LOCALAPPDATA%\KiD` if you ran it under its earlier name); delete that folder for a clean slate.
+Uninstall from Settings → Apps, or turn off Run at startup and delete the portable file. Settings live in `%LOCALAPPDATA%\KiT` (`%LOCALAPPDATA%\KiD` if you ran it under its earlier name); delete that folder for a clean slate.
 </details>
 
 ---
