@@ -9,7 +9,7 @@ Both launches live on the [latest release](https://github.com/SPRIC76/KIT/releas
 
 **Installer:** download [`KIT-Setup.exe`](https://github.com/SPRIC76/KIT/releases/latest/download/KIT-Setup.exe), run it, open **KiT** from Start. Run Setup again to repair. Remove it from **Settings → Apps**. No administrator required for ordinary use.
 
-**Portable:** download [`KIT.exe`](https://github.com/SPRIC76/KIT/releases/latest/download/KIT.exe) and run it from any folder you like. To remove it, turn off **Run at Windows sign-in** in the tray, then delete the file. Preferences live quietly with your other app data — not beside the portable.
+**Portable:** download [`KIT.exe`](https://github.com/SPRIC76/KIT/releases/latest/download/KIT.exe) and run it from any folder you like. To remove it, turn off **Run at startup** in the tray, then delete the file. Preferences live quietly with your other app data — not beside the portable.
 
 **Updates:** tray **Check for updates…** refreshes the copy you are already running. Setup remains the path for first install, repair, and uninstall.
 

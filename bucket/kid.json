@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.8",
+    "version":  "1.1.9",
     "description":  "KiT: Instant screen blackout. Your PC stays awake. Ctrl+Shift+K instantly darkens the screen.",
     "homepage":  "https://spric76.github.io/KIT/",
     "license":  "Freeware",
-    "url":  "https://github.com/SPRIC76/KIT/releases/download/v1.1.8/KIT-Setup.exe",
-    "hash":  "4190708aafda8a3af02a2eb55dbb5e4e0a39e338f941c73a3996e9d27b6f248d",
+    "url":  "https://github.com/SPRIC76/KIT/releases/download/v1.1.9/KIT-Setup.exe",
+    "hash":  "546d2db65d71efa764706f232d60e4593d514a7b25f6fff8831fe0e21790032f",
     "innosetup":  true,
     "bin":  [
         [
@@ -22,6 +22,6 @@
         "github":  "https://github.com/SPRIC76/KIT"
     },
     "autoupdate":  {
-        "url":  "https://github.com/SPRIC76/KIT/releases/download/v1.1.8/KIT-Setup.exe"
+        "url":  "https://github.com/SPRIC76/KIT/releases/download/v1.1.9/KIT-Setup.exe"
     }
 }
