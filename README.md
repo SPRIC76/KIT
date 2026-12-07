@@ -145,7 +145,7 @@ Yes. No account, no tier, nothing to unlock. It's closed-source freeware; the [l
 <details>
 <summary><strong>How is Night different from turning the monitor off?</strong></summary>
 
-Night keeps the machine working while every display goes dark, with no buttons to find. A touch of the mouse or keyboard brings you straight back, or Hold Night keeps it dark until you press Esc or Space. To save power, pick Monitor off in the tray's What Night shows menu: Night then turns the displays off, and a touch still brings them back.
+Night keeps the machine working while every display goes dark, with no buttons to find. A touch of the mouse or keyboard brings you straight back, or Hold Night keeps it dark until you press Esc or Space. To save power, pick Monitor off in the tray's What Night shows menu: Night then turns the displays off, and a touch still brings them back. On a PC that cannot turn its displays off without going to sleep, Night keeps them lit but black and dim instead, and a touch still brings you back.
 </details>
 
 <details>
