@@ -13,7 +13,7 @@ Quiet. Efficient. Under your control. No account. No cloud dashboard. No “enga
 - Offers global hotkeys for Light, Night, Off, and flip — chords only, never a record of what you type
 - Draws its Night faces and control bar locally
 - Checks for updates when it starts and when you choose **Check for updates…**, and asks before installing anything. **Settings → Allow update checks** in the tray turns that off
-- Sends one anonymous count a day: the KiT version, Windows 10 or 11, and which modes, faces and options were used. No ID, no name, no files. **Settings → Send anonymous usage count** in the tray turns it off
+- Sends anonymous counts: a note when KiT starts, another about every 6 hours while it runs, and one a day with which modes, faces and options were used. Each carries only the KiT version and Windows 10 or 11 (the daily one adds your install type and a rough age of your copy). No ID, no name, no files. **Settings → Send anonymous usage count** in the tray turns them off
 - Runs as a single instance
 
 ## What it never does

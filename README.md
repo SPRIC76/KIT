@@ -22,7 +22,7 @@ KiT is a quiet Windows companion that keeps your session awake (Light) or darken
 
 ## Dark doesn't have to be dead.
 
-Night screensavers/faces: Blackout, **Cosmic Marbles** (cosmic anomalous marbles), Cosmos, Slither, Orbit, DVD — or **Monitor off**, which turns your displays off to save power while everything else keeps running. Burn-safe motion. Built to feel alive, not busy.
+Night screensavers/faces: Blackout, **Cosmic Marbles** (cosmic anomalous marbles), Cosmos, Aurora, Clock, Slither, Orbit, DVD — or **Monitor off**, which turns your displays off to save power while everything else keeps running. Burn-safe motion. Built to feel alive, not busy.
 
 Pick a face for Night, or let Random choose one each time. No two Nights play out alike.
 
@@ -62,7 +62,7 @@ One gesture each. No schedules. No idle.  No hassle.
 
 A low-profile bar sits just above the taskbar — there when you want it, gone when you don’t. Double-click the tray icon to show or hide it. Right-click the tray for settings, Ghost, Hold Night, Auto after idle, and the Night faces.
 
-<img src="https://spric76.github.io/KIT/img/tray-menu.png" width="560" alt="KiT's real right-click tray menu with Keys open: Ctrl+Shift+K for Night, Ctrl+Shift+D for Light, tap either twice to flip, hold either 2 seconds for Off, Space or Esc to leave Night, and Change keys; beside it Settings (Allow update checks, Send anonymous usage count), Light, Night, Off, Hide control bar, Ghost bar, Hold Night, Auto after idle, Night brightness, Monitor brightness, What Night shows, Run at startup, Check for updates and Quit">
+<img src="https://spric76.github.io/KIT/img/tray-menu.png" width="560" alt="KiT's real right-click tray menu with Keys open: Ctrl+Shift+K for Night, Ctrl+Shift+D for Light, tap either twice to flip, hold either 2 seconds for Off, Space or Esc to leave Night, and Change keys; beside it Settings, Light, Night, Off, Keep Light, Keep Night, Night brightness, Monitor brightness, What Night shows, Background, Marbles, Night covers, Run at startup, Auto after idle, Hold Night, Check for updates and Quit">
 
 ### Toggles/Keybinds
 
@@ -99,7 +99,7 @@ Single instance, no personal data, no account, no cloud, no keystroke recording,
 | Asks Windows to keep the session and screen awake | Records keystrokes or reads the clipboard |
 | Offers global chords for Light, Night, Off and flip, never a record of what you type | Moves the mouse or presses keys |
 | Checks for updates when it starts and when you click **Check for updates…**; **Settings → Allow update checks** turns that off | Sends your name, an ID, file names or anything you type |
-| Sends one anonymous daily count of the modes and faces used; one tray switch turns it off | Sends anything that identifies you or your PC |
+| Sends anonymous counts (when it starts, every few hours while it runs, and the modes and faces used each day); one tray switch turns them off | Sends anything that identifies you or your PC |
 
 The full account, in the maker's words: [TRUST.md](TRUST.md).
 
