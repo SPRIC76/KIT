@@ -107,6 +107,8 @@ The full account, in the maker's words: [TRUST.md](TRUST.md).
 
 ## Running in under a minute.
 
+KiT is free. Get it only from github.com/SPRIC76/KIT, winget or Scoop. Anyone charging for it isn't us.
+
 Both launches live on the [latest release](https://github.com/SPRIC76/KIT/releases/latest).
 
 See it first: [spric76.github.io/KIT](https://spric76.github.io/KIT/) — every mode and face, then the download.
@@ -139,7 +141,7 @@ More paths: [Download](docs/DOWNLOAD.md). How it earns trust: [Trust](TRUST.md).
 <details>
 <summary><strong>Is it really free?</strong></summary>
 
-Yes. No account, no tier, nothing to unlock. It's closed-source freeware; the [license](LICENSE) says exactly what that means.
+Yes. No account, no tier, nothing to unlock. It's closed-source freeware; the [license](LICENSE) says exactly what that means. KiT also uses parts made by others, listed with their licenses in the [third-party notices](THIRD-PARTY-NOTICES.txt).
 </details>
 
 <details>

@@ -1,6 +1,6 @@
 # Security
 
-KiT is a small local Windows program. It holds no accounts, keeps no server, and opens the network only for the opt-in **Check for updates…** path, which talks to this repository's GitHub Releases and nothing else. The full account of what it does and refuses to do is in [Trust](TRUST.md).
+KiT is a small local Windows program with no accounts. It goes online for two things: to look for a newer KiT, and to send a count of its use that carries no ID and nothing that identifies you or your PC. Each has its own switch under **Settings** in the tray. In the EU, the EEA and the UK the count stays off until you turn it on. The update check asks mk1made.us and this repository's GitHub Releases, and an update is downloaded only from GitHub Releases. The full account of what it does and refuses to do is in [Trust](TRUST.md).
 
 ## Reporting a problem
 

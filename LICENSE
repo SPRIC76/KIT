@@ -1,20 +1,50 @@
-KiT — End-User License Agreement
+KiT — Freeware License
 
 Copyright (c) 2026 MK1 Enterprise. All rights reserved.
 
-This software ("KiT") is licensed, not sold. MK1 Enterprise grants you a
-free, personal, non-exclusive, non-transferable license to download,
-install, and run KiT for as long as you like, on any machine you own or
-control.
+KiT is freeware: licensed, not sold, and free of charge. MK1 Enterprise
+grants you a free, non-exclusive, non-transferable license to download,
+install, and use KiT, at home or at work, for as long as you like, on any
+machine you own or control.
+
+The only official source is github.com/SPRIC76/KIT, including the winget and
+Scoop listings that download from it.
+
+You may change your own copy to suit your own setup, and use the changed
+copy under this license on machines you own or control. You may not share,
+publish, or distribute a changed copy.
 
 You may not:
 
-  - modify, decompile, reverse engineer, or create derivative works of KiT;
-  - redistribute, repackage, mirror, or rehost the KiT installer or binary
-    outside of the official channels (github.com/SPRIC76/KIT and its
-    published Scoop, winget, and Chocolatey manifests);
-  - sublicense, sell, rent, or lease KiT to any third party;
+  - redistribute, repackage, mirror, upload, or rehost KiT, free or paid.
+    Share the link, not the file;
+  - sell, rent, lease, sublicense, or charge anyone for KiT, alone or bundled
+    with anything else;
+  - present KiT, or any part of it, as your own work;
   - remove or alter any copyright, trademark, or attribution notice.
+
+You may not reverse engineer, decompile, disassemble, deobfuscate or
+otherwise try to derive the method, design or source of KiT beyond what its
+shipped files show, nor use any person, tool or AI agent to do so. You may
+not create, share or publish a derivative work, port or re-implementation of
+KiT; changing your own copy for your own setup, as allowed above, is not a
+derivative work under this sentence. Where the law of your country allows any
+of this regardless, this clause applies as far as that law permits.
+
+Name and logo. "KiT", "Keep it Ticking", "Mk1", "Mk1 made" and their logos
+belong to MK1 Enterprise, and this license gives no right to use them. Do not
+use them to name, promote, or pass off other software, websites, or
+downloads.
+
+Third-party parts. KiT uses pystray, which is covered by the GNU Lesser
+General Public License version 3 (LGPL-3.0), and other third-party parts.
+THIRD-PARTY-NOTICES.txt lists them with their licenses. Each part's own
+license governs that part, and where it differs from this one, it wins; the
+limits above do not override it. Nothing in this license stops you from
+changing pystray, combining your changed version with your own copy of KiT,
+or reverse engineering KiT as far as needed to debug that change.
+
+Linking to the official source is always welcome.
 
 All rights not expressly granted above are reserved by MK1 Enterprise.
 
@@ -25,6 +55,5 @@ be liable for any claim, damages, or other liability, whether in an action
 of contract, tort, or otherwise, arising from, out of, or in connection with
 KiT or the use or other dealings in KiT.
 
-This license terminates automatically if you violate any of its terms.
-Upon termination you must stop using KiT and delete all copies in your
-possession.
+This license terminates automatically if you violate any of its terms. Upon
+termination you must stop using KiT and delete all copies in your possession.
